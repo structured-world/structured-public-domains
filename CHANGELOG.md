@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.66](https://github.com/structured-world/structured-public-domains/compare/v0.0.65...v0.0.66) - 2026-11-30
+
+### Data
+
+PSL data update: +2 -0 domains.
+
+<details><summary>Added (2)</summary>
+
+```
+deed.page
+deepdynamic.space
+```
+
+</details>
+
+
 ## [0.0.65](https://github.com/structured-world/structured-public-domains/compare/v0.0.64...v0.0.65) - 2026-11-29
 
 ### Data
