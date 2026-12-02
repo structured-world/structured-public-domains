@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.67](https://github.com/structured-world/structured-public-domains/compare/v0.0.66...v0.0.67) - 2026-12-02
+
+### Data
+
+PSL data update: +2 -0 domains.
+
+<details><summary>Added (2)</summary>
+
+```
+ferrite.run
+threadedstack.dev
+```
+
+</details>
+
+
 ## [0.0.66](https://github.com/structured-world/structured-public-domains/compare/v0.0.65...v0.0.66) - 2026-11-30
 
 ### Data
