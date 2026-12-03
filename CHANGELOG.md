@@ -7,6 +7,51 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.68](https://github.com/structured-world/structured-public-domains/compare/v0.0.67...v0.0.68) - 2026-12-03
+
+### Data
+
+PSL data update: +23 -1 domains.
+
+<details><summary>Added (23)</summary>
+
+```
+*.loop32.app
+*.strw.app
+*.xver.run
+1sol.pk
+abasthan.app
+api.myxclade.com
+applippli.site
+apps.aos.qa.quanticxusercontent.com
+apps.aos.quanticxusercontent.com
+artifen.site
+brainerce.app
+draftbit.dev
+draftbit.page
+dyn.ninja
+elf.site
+flypod.page
+hidns.cc
+lifedb.host
+myxclade.com
+pdaspace.cz
+visordeploy.com
+zite.so
+zzo.kr
+```
+
+</details>
+
+<details><summary>Removed (1)</summary>
+
+```
+strw.app
+```
+
+</details>
+
+
 ## [0.0.67](https://github.com/structured-world/structured-public-domains/compare/v0.0.66...v0.0.67) - 2026-12-02
 
 ### Data
