@@ -7,6 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.69](https://github.com/structured-world/structured-public-domains/compare/v0.0.68...v0.0.69) - 2026-12-04
+
+### Data
+
+PSL data update: +2 -1 domains.
+
+<details><summary>Added (2)</summary>
+
+```
+*.hercules.cloud
+mysoftr.app
+```
+
+</details>
+
+<details><summary>Removed (1)</summary>
+
+```
+hercules-app.com
+```
+
+</details>
+
+
 ## [0.0.68](https://github.com/structured-world/structured-public-domains/compare/v0.0.67...v0.0.68) - 2026-12-03
 
 ### Data
