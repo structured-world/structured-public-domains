@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.70](https://github.com/structured-world/structured-public-domains/compare/v0.0.69...v0.0.70) - 2026-12-05
+
+### Data
+
+PSL data update: +8 -0 domains.
+
+<details><summary>Added (8)</summary>
+
+```
+bigscoots-staging.com
+c-om.kr
+c-om.us
+digicompute.dev
+framersandbox.com
+frmr.app
+html2site.com
+kgdrop.com
+```
+
+</details>
+
+
 ## [0.0.69](https://github.com/structured-world/structured-public-domains/compare/v0.0.68...v0.0.69) - 2026-12-04
 
 ### Data
