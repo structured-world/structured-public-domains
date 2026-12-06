@@ -7,6 +7,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.71](https://github.com/structured-world/structured-public-domains/compare/v0.0.70...v0.0.71) - 2026-12-06
+
+### Data
+
+PSL data update: +11 -0 domains.
+
+<details><summary>Added (11)</summary>
+
+```
+*.litng.ai
+cans.page
+editor-canvas-dev.weweb.app
+editor-canvas.weweb.app
+foundable.app
+nanou.page
+preview.vekrunapp.com
+production.weweb.app
+skyscribe.site
+staging.weweb.app
+suddn.page
+```
+
+</details>
+
+
 ## [0.0.70](https://github.com/structured-world/structured-public-domains/compare/v0.0.69...v0.0.70) - 2026-12-05
 
 ### Data
