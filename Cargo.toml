@@ -1,6 +1,6 @@
 [package]
 name = "structured-public-domains"
-version = "0.0.71"
+version = "0.0.72"
 edition = "2024"
 rust-version = "1.92"
 authors = ["Dmitry Prudnikov <mail@polaz.com>"]

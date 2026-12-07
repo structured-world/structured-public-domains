@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.72](https://github.com/structured-world/structured-public-domains/compare/v0.0.71...v0.0.72) - 2026-12-07
+
+### Data
+
+PSL data update: +3 -0 domains.
+
+<details><summary>Added (3)</summary>
+
+```
+bbroot.com
+bot.cd
+l.cd
+```
+
+</details>
+
+
 ## [0.0.71](https://github.com/structured-world/structured-public-domains/compare/v0.0.70...v0.0.71) - 2026-12-06
 
 ### Data
