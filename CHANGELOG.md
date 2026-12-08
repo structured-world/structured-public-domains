@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.73](https://github.com/structured-world/structured-public-domains/compare/v0.0.72...v0.0.73) - 2026-12-08
+
+### Data
+
+PSL data update: +4 -0 domains.
+
+<details><summary>Added (4)</summary>
+
+```
+agent37.app
+shipo.dev
+var.re
+zz.ac
+```
+
+</details>
+
+
 ## [0.0.72](https://github.com/structured-world/structured-public-domains/compare/v0.0.71...v0.0.72) - 2026-12-07
 
 ### Data
