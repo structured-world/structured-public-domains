@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.75](https://github.com/structured-world/structured-public-domains/compare/v0.0.74...v0.0.75) - 2026-12-10
+
+### Data
+
+PSL data update: +2 -0 domains.
+
+<details><summary>Added (2)</summary>
+
+```
+apps.mistral.run
+cloud.mistral.run
+```
+
+</details>
+
+
 ## [0.0.74](https://github.com/structured-world/structured-public-domains/compare/v0.0.73...v0.0.74) - 2026-12-09
 
 ### Data
