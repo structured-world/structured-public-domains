@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.77](https://github.com/structured-world/structured-public-domains/compare/v0.0.76...v0.0.77) - 2026-12-12
+
+### Testing
+
+- *(npm)* probe that the served trie keeps up with the live PSL ([#108](https://github.com/structured-world/structured-public-domains/pull/108))
+
 ## [0.0.76](https://github.com/structured-world/structured-public-domains/compare/v0.0.75...v0.0.76) - 2026-12-12
 
 ### Data
