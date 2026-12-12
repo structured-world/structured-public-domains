@@ -7,6 +7,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.76](https://github.com/structured-world/structured-public-domains/compare/v0.0.75...v0.0.76) - 2026-12-12
+
+### Data
+
+PSL data update: +15 -0 domains.
+
+<details><summary>Added (15)</summary>
+
+```
+ap-southeast-2.convex.cloud
+ap-southeast-2.convex.site
+apac.smithbox.dev
+aws.smithbox.dev
+azure.smithbox.dev
+ca-central-1.convex.cloud
+ca-central-1.convex.site
+eu.smithbox.dev
+frame.awenusercontent.com
+hosting.agentlab.run
+mydoo.page
+smithbox.dev
+thefusebase.app
+unrent.page
+usercontent.me
+```
+
+</details>
+
+
 ## [0.0.75](https://github.com/structured-world/structured-public-domains/compare/v0.0.74...v0.0.75) - 2026-12-10
 
 ### Data
