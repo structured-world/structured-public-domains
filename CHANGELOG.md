@@ -7,6 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.77](https://github.com/structured-world/structured-public-domains/compare/v0.0.76...v0.0.77) - 2026-12-13
+
+### Data
+
+PSL data update: +10 -0 domains.
+
+<details><summary>Added (10)</summary>
+
+```
+*.sbox.sh
+eu.vesence.app
+here-apps.io
+is.here.io
+lumi.ing
+neolo.app
+on.spaceapp.dev
+us.vesence.app
+vesence.app
+wolkie.dev
+```
+
+</details>
+
+
 ## [0.0.76](https://github.com/structured-world/structured-public-domains/compare/v0.0.75...v0.0.76) - 2026-12-12
 
 ### Data
