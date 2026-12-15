@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.79](https://github.com/structured-world/structured-public-domains/compare/v0.0.78...v0.0.79) - 2026-12-15
+
+### Data
+
+PSL data update: +0 -1 domains.
+
+<details><summary>Removed (1)</summary>
+
+```
+ntdll.top
+```
+
+</details>
+
+
 ## [0.0.78](https://github.com/structured-world/structured-public-domains/compare/v0.0.77...v0.0.78) - 2026-12-14
 
 ### Data
