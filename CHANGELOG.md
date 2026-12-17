@@ -7,6 +7,44 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.80](https://github.com/structured-world/structured-public-domains/compare/v0.0.79...v0.0.80) - 2026-12-17
+
+### Data
+
+PSL data update: +10 -7 domains.
+
+<details><summary>Added (10)</summary>
+
+```
+app.layerbase.tech
+bkk1.xverstorage.com
+codara.cloud
+kk5.uk
+layerbase.tech
+meetsurge.page
+onakuru.app
+statikcms.app
+tun.unrent.page
+withamp.app
+```
+
+</details>
+
+<details><summary>Removed (7)</summary>
+
+```
+1kapp.com
+appchizi.com
+applinzi.com
+mircloud.ru
+nett.to
+sinaapp.com
+vipsinaapp.com
+```
+
+</details>
+
+
 ## [0.0.79](https://github.com/structured-world/structured-public-domains/compare/v0.0.78...v0.0.79) - 2026-12-15
 
 ### Data
