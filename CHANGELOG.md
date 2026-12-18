@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.81](https://github.com/structured-world/structured-public-domains/compare/v0.0.80...v0.0.81) - 2026-12-18
+
+### Data
+
+PSL data update: +0 -1 domains.
+
+<details><summary>Removed (1)</summary>
+
+```
+wafflecell.com
+```
+
+</details>
+
+
 ## [0.0.80](https://github.com/structured-world/structured-public-domains/compare/v0.0.79...v0.0.80) - 2026-12-17
 
 ### Data
