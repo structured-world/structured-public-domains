@@ -7,6 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.82](https://github.com/structured-world/structured-public-domains/compare/v0.0.81...v0.0.82) - 2026-12-20
+
+### Data
+
+PSL data update: +9 -0 domains.
+
+<details><summary>Added (9)</summary>
+
+```
+cutveysites.com
+liveme.page
+localhost.cc
+mazeusercontent.co
+one9x.app
+path.build
+plurabase.app
+rigaway.app
+uk.app
+```
+
+</details>
+
+
 ## [0.0.81](https://github.com/structured-world/structured-public-domains/compare/v0.0.80...v0.0.81) - 2026-12-18
 
 ### Data
