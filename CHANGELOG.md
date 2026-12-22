@@ -7,6 +7,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.83](https://github.com/structured-world/structured-public-domains/compare/v0.0.82...v0.0.83) - 2026-12-22
+
+### Data
+
+PSL data update: +11 -0 domains.
+
+<details><summary>Added (11)</summary>
+
+```
+apps.arraylake.app
+clusterz.app
+gitmoap.page
+louped.dev
+louped.page
+meticulous-preview.app
+miovisionusercontent.com
+nl0.net
+onstacks.site
+phronsandbox.com
+runkeg.dev
+```
+
+</details>
+
+
 ## [0.0.82](https://github.com/structured-world/structured-public-domains/compare/v0.0.81...v0.0.82) - 2026-12-20
 
 ### Data
