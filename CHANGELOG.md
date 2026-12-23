@@ -7,6 +7,41 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.84](https://github.com/structured-world/structured-public-domains/compare/v0.0.83...v0.0.84) - 2026-12-23
+
+### Data
+
+PSL data update: +12 -2 domains.
+
+<details><summary>Added (12)</summary>
+
+```
+amp.pr
+co.cv
+furry.biz
+hostilo.page
+kleap.io
+merka.space
+ndjp.net
+onmajoriso.com
+preview.xmit.co
+pride.moe
+simularbox.app
+tz.kg
+```
+
+</details>
+
+<details><summary>Removed (2)</summary>
+
+```
+*.xmit.co
+scrysec.com
+```
+
+</details>
+
+
 ## [0.0.83](https://github.com/structured-world/structured-public-domains/compare/v0.0.82...v0.0.83) - 2026-12-22
 
 ### Data
